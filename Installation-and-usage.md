@@ -1,4 +1,3 @@
-## Usage
 First of all, make sure **not** to connect to multiplayer servers with hl-capture loaded, as this could cause a VAC ban.
 
 Download or build `libhl_capture.so`. Get the full path to the folder where you put it (for example, by running `pwd` from the terminal in that folder).
