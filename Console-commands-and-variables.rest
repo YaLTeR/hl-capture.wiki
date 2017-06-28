@@ -59,6 +59,9 @@ cap_stop
 cap_test
  - Attempts to start and stop the capturing to check the settings, outputs if everything was good or if some error has happened.
 
+cap_version
+ - Prints the hl-capture version.
+
 cap_video_bitrate
  - Default: ``0``
  - The video bitrate, in kbps. Certain formats require this to be set to ``0`` for CRF to be used.
