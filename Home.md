@@ -1,1 +1,1 @@
-Welcome to the hl-capture wiki!
+Welcome to the hl-capture wiki! Check out the pages on the right -->
