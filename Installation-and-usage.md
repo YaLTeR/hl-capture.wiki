@@ -18,7 +18,7 @@ then you need to delete `libstdc++.so.6` and `libgcc_s.so.1` located in `~/.stea
 ## Usage
 Once again, make sure **not** to connect to multiplayer servers with hl-capture loaded, as this could cause a VAC ban.
 
-Launch Half-Life in **fullscreen** to make hl-capture use the GPU acceleration, which makes everything way faster.
+Launch Half-Life in **fullscreen** to make hl-capture use the GPU acceleration, which makes everything way faster. If you don't have OpenCL installed or your GPU does not support it, the game will freeze for about 5 seconds the first time you try to start the capturing.
 
 If you need to quickly capture and upload a demo, you can simply do `playdemo <name>;cap_start` and wait for the demo to finish playing back. The video will be saved to `capture.mp4` in your Half-Life folder.
 
