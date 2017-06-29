@@ -5,7 +5,15 @@ First of all, make sure **not** to connect to multiplayer servers with hl-captur
 
 The easiest way of loading hl-capture (that, unfortunately, doesn't always work) is going into Half-Life's properties by right clicking it in Steam's game list, then pressing Set Launch Options, and entering `LD_PRELOAD="/full/path/to/your/libhl_capture.so" %command%`. Launch Half-Life through Steam and verify that hl-capture is loaded by checking that `cap_` console commands and variables exist. Make sure to clear the launch options after you're done using hl-capture to not get VAC banned accidentally by connecting to a multiplayer server with hl-capture loaded.
 
-Another way is by using a shell script to run Half-Life. Download [this example script](https://gist.github.com/YaLTeR/262d60eef7933f8c61e122cde0c548cb), change the variables inside appropriately, mark it as executable. Then launch Half-Life with hl-capture by running the shell script.
+Another way is by using a shell script to run Half-Life. Download [this example script](https://gist.github.com/YaLTeR/262d60eef7933f8c61e122cde0c548cb), change the variables inside appropriately, mark it as executable. Then launch Half-Life with hl-capture by running the shell script. If you have errors like
+```
+libGL error: unable to load driver: radeonsi_dri.so
+libGL error: driver pointer missing
+libGL error: failed to load driver: radeonsi
+libGL error: unable to load driver: swrast_dri.so
+libGL error: failed to load driver: swrast
+```
+then you need to delete `libstdc++.so.6` and `libgcc_s.so.1` located in `~/.steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu/`.
 
 ## Usage
 Once again, make sure **not** to connect to multiplayer servers with hl-capture loaded, as this could cause a VAC ban.
