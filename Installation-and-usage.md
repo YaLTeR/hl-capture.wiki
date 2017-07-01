@@ -1,3 +1,5 @@
+Video covering the installation and basic usage: https://youtu.be/yIoirAI-gkI
+
 ## Installation
 First of all, make sure **not** to connect to multiplayer servers with hl-capture loaded, as this could cause a VAC ban.
 
