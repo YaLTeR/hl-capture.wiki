@@ -8,11 +8,11 @@ cap_audio_bitrate
 
 cap_audio_encoder
  - Default: ``aac``
- - Sets the audio encoder, or shows the currently selected audio encoder. Other encoders include ``libopus`` and ``libvorbis`` (for WebM), ``libmp3lame`` and any others supported by FFMpeg.
+ - Sets the audio encoder, or shows the currently selected audio encoder. Other encoders include ``libopus`` and ``libvorbis`` (for WebM), ``libmp3lame`` and any others supported by FFmpeg.
 
 cap_audio_encoder_settings
  - Default: (empty)
- - Sets the FFMpeg audio encoder settings in ``key=value key2=value2 <...>`` format.
+ - Sets the FFmpeg audio encoder settings in ``key=value key2=value2 <...>`` format.
 
 cap_crf
  - Default: ``15``
@@ -32,7 +32,7 @@ cap_muxer_settings
 
 cap_pixel_format
  - Default: (empty)
- - Sets the output pixel format. If empty, uses the best format supported by the encoder. The values are the same as for the ``-pix_fmt`` ffmpeg option, for example ``yuv444p``.
+ - Sets the output pixel format. If empty, uses the best format supported by the encoder. The values are the same as for the ``-pix_fmt`` FFmpeg option, for example ``yuv444p``.
 
 cap_playdemostop
  - Default: ``1``
@@ -68,11 +68,11 @@ cap_video_bitrate
 
 cap_video_encoder
  - Default: ``libx264``
- - Sets the video encoder, or shows the currently selected video encoder. ``libx264`` is the popular H.264 encoder which is very fast, has good quality and is supported by pretty much every player. Other encoders include ``libvpx`` for VP8, ``libvpx-vp9`` for VP9, ``png`` for PNG frames and any others supported by FFMpeg.
+ - Sets the video encoder, or shows the currently selected video encoder. ``libx264`` is the popular H.264 encoder which is very fast, has good quality and is supported by pretty much every player. Other encoders include ``libvpx`` for VP8, ``libvpx-vp9`` for VP9, ``png`` for PNG frames and any others supported by FFmpeg.
 
 cap_video_encoder_settings
  - Default: (empty)
- - Sets the FFMpeg video encoder settings in ``key=value key2=value2 <...>`` format.
+ - Sets the FFmpeg video encoder settings in ``key=value key2=value2 <...>`` format.
 
 cap_volume
  - Default: ``0.4``
