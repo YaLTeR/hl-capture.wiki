@@ -84,4 +84,4 @@ cap_vpx_threads
 
 cap_x264_preset
  - Default: ``veryfast``
- - Sets the ``libx264`` and ``libx265`` encoding preset. These control the speed vs. quality ratio. Set to ``ultrafast`` for the fastest capturing speed. See the `FFMpeg guide <https://trac.ffmpeg.org/wiki/Encode/H.264>`_ for more in-depth explanation.
+ - Sets the ``libx264`` and ``libx265`` encoding preset. These control the speed vs. quality ratio. Set to ``ultrafast`` for the fastest encoding speed. See the `FFmpeg guide <https://trac.ffmpeg.org/wiki/Encode/H.264>`_ for more in-depth explanation.
