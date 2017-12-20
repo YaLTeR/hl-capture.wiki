@@ -16,7 +16,7 @@ cap_audio_encoder_settings
 
 cap_crf
  - Default: ``15``
- - Sets the video CRF (constant rate factor). The higher the value the lower the quality and the file size. ``0`` is lossless, ``18`` is visually lossless. Around ``23`` is a good value for YouTube, and ``18`` is a good value for downloadable video qualities.
+ - Sets the video CRF (constant rate factor). The higher the value the lower the quality and the file size. For x264, ``0`` is lossless, ``18`` is visually lossless. Around ``23`` is a good value for YouTube, and ``18`` is a good value for downloadable video qualities.
 
 cap_filename
  - Default: ``capture.mp4``
