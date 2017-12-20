@@ -1,5 +1,11 @@
 Video covering the installation and basic usage: https://youtu.be/yIoirAI-gkI
 
+## Dependencies
+hl-capture requires the 32-bit OpenCL ICD to run, and (optionally) a GPU-specific 32-bit OpenCL package to actually utilize the GPU acceleration. Below you can see the package names for some of the distributions:
+- Arch Linux: `lib32-ocl-icd`
+- Fedora: `ocl-icd.i686`
+- Ubuntu-based: `ocl-icd-opencl-dev:i386`
+
 ## Installation
 First of all, make sure **not** to connect to multiplayer servers with hl-capture loaded, as this could cause a VAC ban.
 
