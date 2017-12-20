@@ -20,7 +20,7 @@ cap_crf
 
 cap_filename
  - Default: ``capture.mp4``
- - Sets the output file name, relative to the Half-Life directory. Absolute paths are also supported, for example ``/home/yalter/video.mp4``. If image sequence output is used, the filename should contain the format number specifier, just like in the ffmpeg command line parameters, for instance ``/home/yalter/temp/%03d.png``.
+ - Sets the output file name, relative to the Half-Life directory. Absolute paths are also supported, for example ``/home/yalter/video.mp4``. If image sequence output is used, the filename should contain the format number specifier, just like in the FFmpeg command line parameters, for instance ``/home/yalter/temp/%03d.png``.
 
 cap_fps
  - Default: ``60``
